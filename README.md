@@ -16,7 +16,7 @@ Bandcamp's feed has a sidebar called "New releases from artists you follow". It 
 ## Install
  
 1. Install a userscript manager: [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
-2. Open `bandcamp-new-releases.user.js` in this repository and click **Raw**. The manager offers to install it.
+2. Open [bandcamp-releases-from-follows.user.js](https://raw.githubusercontent.com/deeprhythms/bandcamp-releases-from-follows-userscript/main/bandcamp-releases-from-follows.user.js). The manager offers to install it, and later picks up new versions from the same address.
 3. Log in to Bandcamp and open your feed: `https://bandcamp.com/<your-username>/feed`.
 4. Click **open as full page ↗** under the sidebar list, or add `#releases` to the feed URL.
 ## The first run is slow on purpose
@@ -61,6 +61,10 @@ Data is stored in your browser's `localStorage` for bandcamp.com, under keys sta
 - Followed fans are not included, only artists and labels.
 - Preview links expire, so each one is fetched when you press play.
 - Data lives in one browser. It doesn't sync between devices.
+## License
+ 
+MIT. See [LICENSE](LICENSE).
+ 
 ## Not affiliated with Bandcamp
  
 This is an unofficial script. Use it at your own discretion and keep the request pace as it is.
